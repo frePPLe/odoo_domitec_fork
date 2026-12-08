@@ -379,7 +379,7 @@ class importer(object):
                                     "min_ordered"
                                 ] = date_ordered
 
-                        if (item_id, supplier_id) not in product_supplier_dict:
+                        if (item_id, supplier_id) not in product_supplier_dict or True:
                             product = product_product.browse(int(item_id))
                             # look first for a record for that specific variant/product
                             supplier = product_supplierinfo.search(
